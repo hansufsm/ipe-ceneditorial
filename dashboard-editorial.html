@@ -34,6 +34,8 @@
   th{color:var(--muted);font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}
   .tag{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.78rem;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
   .tag.ok{color:var(--accent);border-color:rgba(45,212,168,.4)}
+  td a{color:var(--accent2);text-decoration:none;font-weight:600}
+  td a:hover{text-decoration:underline}
   .note{border-left:3px solid var(--gold);background:rgba(232,179,75,.08);border-radius:0 14px 14px 0;padding:14px 16px;color:var(--muted);font-size:.92rem;margin-top:28px}
   .note strong{color:var(--gold)}
   footer{text-align:center;padding:24px 20px 36px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
@@ -70,8 +72,8 @@
 
   <h2>Tempo de atraso ao alertar</h2>
   <div class="panel">
-    <div class="bar-row"><span class="lbl">Manuscrito A</span><div class="track"><div class="fill red" style="width:100%"></div></div><span class="val">92d</span></div>
-    <div class="bar-row"><span class="lbl">Manuscrito B</span><div class="track"><div class="fill gold" style="width:9%"></div></div><span class="val">8d</span></div>
+    <div class="bar-row"><span class="lbl">Manuscrito 98859</span><div class="track"><div class="fill red" style="width:100%"></div></div><span class="val">92d</span></div>
+    <div class="bar-row"><span class="lbl">Manuscrito 100141</span><div class="track"><div class="fill gold" style="width:9%"></div></div><span class="val">8d</span></div>
     <p class="hint">Média de 50 dias entre a parada do manuscrito e a notificação ao editor de seção.</p>
   </div>
 
@@ -94,9 +96,9 @@
     <table>
       <thead><tr><th>Data</th><th>Manuscrito</th><th>Seção</th><th>Alerta</th><th>Editor</th><th>Status</th></tr></thead>
       <tbody>
-        <tr><td>17/12 · 11:49</td><td>B</td><td>Biologia-Botânica</td><td>Sem revisor há 8d</td><td>Raquel</td><td><span class="tag ok">Notificado</span></td></tr>
-        <tr><td>17/12 · 12:20</td><td>A</td><td>Geografia</td><td>Revisão em atraso há 92d</td><td>Lucas</td><td><span class="tag ok">Notificado</span></td></tr>
-        <tr><td>17/12 · 12:20</td><td>A</td><td>Geografia</td><td>Revisão em atraso há 92d</td><td>Anderson</td><td><span class="tag ok">Notificado</span></td></tr>
+        <tr><td>17/12 · 11:49</td><td><a href="https://periodicos.ufsm.br/cienciaenatura/workflow/index/100141/3" target="_blank" rel="noopener">100141</a></td><td>Biologia-Botânica</td><td>Sem revisor há 8d</td><td>Raquel</td><td><span class="tag ok">Notificado</span></td></tr>
+        <tr><td>17/12 · 12:20</td><td><a href="https://periodicos.ufsm.br/cienciaenatura/workflow/index/98859/3" target="_blank" rel="noopener">98859</a></td><td>Geografia</td><td>Revisão em atraso há 92d</td><td>Lucas</td><td><span class="tag ok">Notificado</span></td></tr>
+        <tr><td>17/12 · 12:20</td><td><a href="https://periodicos.ufsm.br/cienciaenatura/workflow/index/98859/3" target="_blank" rel="noopener">98859</a></td><td>Geografia</td><td>Revisão em atraso há 92d</td><td>Anderson</td><td><span class="tag ok">Notificado</span></td></tr>
       </tbody>
     </table>
     <p class="hint">Quando um editor responder ou o manuscrito avançar de fase, o status muda para "Respondido" ou "Resolvido", com a data registrada.</p>
