@@ -36,6 +36,10 @@
   .tag.ok{color:var(--accent);border-color:rgba(45,212,168,.4)}
   td a{color:var(--accent2);text-decoration:none;font-weight:600}
   td a:hover{text-decoration:underline}
+  td a.tip{position:relative}
+  td a.tip::after{content:attr(data-title);position:absolute;left:0;bottom:calc(100% + 8px);z-index:10;width:max-content;max-width:280px;white-space:normal;background:#1f2a3f;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:.85rem;font-weight:400;line-height:1.4;box-shadow:0 12px 28px rgba(0,0,0,.45);opacity:0;pointer-events:none;transform:translateY(4px);transition:opacity .15s ease,transform .15s ease}
+  td a.tip:hover::after,td a.tip:focus::after{opacity:1;transform:translateY(0)}
+
   .note{border-left:3px solid var(--gold);background:rgba(232,179,75,.08);border-radius:0 14px 14px 0;padding:14px 16px;color:var(--muted);font-size:.92rem;margin-top:28px}
   .note strong{color:var(--gold)}
   footer{text-align:center;padding:24px 20px 36px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
@@ -96,9 +100,9 @@
     <table>
       <thead><tr><th>Data</th><th>Manuscrito</th><th>Seção</th><th>Alerta</th><th>Editor</th><th>Status</th></tr></thead>
       <tbody>
-        <tr><td>17/12 · 11:49</td><td><a href="https://periodicos.ufsm.br/cienciaenatura/workflow/index/100141/3" target="_blank" rel="noopener">100141</a></td><td>Biologia-Botânica</td><td>Sem revisor há 8d</td><td>Raquel</td><td><span class="tag ok">Notificado</span></td></tr>
-        <tr><td>17/12 · 12:20</td><td><a href="https://periodicos.ufsm.br/cienciaenatura/workflow/index/98859/3" target="_blank" rel="noopener">98859</a></td><td>Geografia</td><td>Revisão em atraso há 92d</td><td>Lucas</td><td><span class="tag ok">Notificado</span></td></tr>
-        <tr><td>17/12 · 12:20</td><td><a href="https://periodicos.ufsm.br/cienciaenatura/workflow/index/98859/3" target="_blank" rel="noopener">98859</a></td><td>Geografia</td><td>Revisão em atraso há 92d</td><td>Anderson</td><td><span class="tag ok">Notificado</span></td></tr>
+        <tr><td>17/12 · 11:49</td><td><a class="tip" href="https://periodicos.ufsm.br/cienciaenatura/workflow/index/100141/3" target="_blank" rel="noopener" data-title="Leaf anatomy and ecological strategies of two Hymenaea species from the Brazilian Cerrado from Western Goiás">100141</a></td><td>Biologia-Botânica</td><td>Sem revisor há 8d</td><td>Raquel</td><td><span class="tag ok">Notificado</span></td></tr>
+        <tr><td>17/12 · 12:20</td><td><a class="tip" href="https://periodicos.ufsm.br/cienciaenatura/workflow/index/98859/3" target="_blank" rel="noopener" data-title="Literacia dos Solos na ENEA 2030">98859</a></td><td>Geografia</td><td>Revisão em atraso há 92d</td><td>Lucas</td><td><span class="tag ok">Notificado</span></td></tr>
+        <tr><td>17/12 · 12:20</td><td><a class="tip" href="https://periodicos.ufsm.br/cienciaenatura/workflow/index/98859/3" target="_blank" rel="noopener" data-title="Literacia dos Solos na ENEA 2030">98859</a></td><td>Geografia</td><td>Revisão em atraso há 92d</td><td>Anderson</td><td><span class="tag ok">Notificado</span></td></tr>
       </tbody>
     </table>
     <p class="hint">Quando um editor responder ou o manuscrito avançar de fase, o status muda para "Respondido" ou "Resolvido", com a data registrada.</p>
