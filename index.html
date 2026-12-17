@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ipê · Assistente Digital Editorial e Acadêmico</title>
+<meta name="description" content="Portal do Ipê, agente pessoal que acompanha o fluxo editorial da Revista Ciência e Natura, organiza a caixa de entrada e registra cada ação.">
+<style>
+  :root{
+    --bg:#0d1117; --bg2:#111827; --card:#161e2e; --line:#26324a;
+    --text:#e8edf5; --muted:#9fb0c7; --accent:#2dd4a8; --accent2:#5b8cff; --gold:#e8b34b;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .hero{
+    padding:64px 20px 48px;text-align:center;position:relative;overflow:hidden;
+    background:radial-gradient(600px 300px at 50% -80px,rgba(45,212,168,.25),transparent 70%),
+               radial-gradient(500px 260px at 85% 0,rgba(91,140,255,.18),transparent 70%),
+               linear-gradient(180deg,var(--bg2),var(--bg));
+  }
+  .badge{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:.8rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+  .tree{font-size:3.4rem;margin:18px 0 4px;display:block}
+  h1{font-size:clamp(2.2rem,8vw,3.4rem);line-height:1.15;letter-spacing:-.02em}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{max-width:620px;margin:16px auto 0;color:var(--muted);font-size:1.05rem}
+  .cta{display:inline-block;margin-top:28px;padding:14px 28px;border-radius:14px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#06121a;font-weight:700;text-decoration:none;font-size:1rem;box-shadow:0 10px 30px rgba(45,212,168,.25)}
+  .cta:active{transform:scale(.98)}
+  main{max-width:880px;margin:0 auto;padding:8px 20px 56px}
+  h2{font-size:1.35rem;margin:40px 0 14px;letter-spacing:-.01em}
+  .grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+  .card .ico{font-size:1.6rem;display:block;margin-bottom:8px}
+  .card h3{font-size:1.05rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .flow{counter-reset:step;display:grid;gap:12px}
+  .step{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+  .step::before{counter-increment:step;content:counter(step);flex:0 0 32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#06121a;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+  .step p{color:var(--muted);font-size:.95rem}
+  .step strong{color:var(--text)}
+  .note{border-left:3px solid var(--gold);background:rgba(232,179,75,.08);border-radius:0 14px 14px 0;padding:16px 18px;color:var(--muted);font-size:.95rem}
+  .note strong{color:var(--gold)}
+  footer{text-align:center;padding:28px 20px 40px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+  footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="badge">Revista Ciência e Natura · UFSM/CCNE</span>
+  <span class="tree" aria-hidden="true">🌿</span>
+  <h1>Somos o <span class="grad">Ipê</span> e o Prof. Hans</h1>
+  <p class="sub">Um assistente digital e um editor trabalhando juntos: acompanhamos o fluxo editorial, cuidamos da caixa de entrada e registramos cada ação — para que nenhum manuscrito fique esperando em silêncio.</p>
+  <a class="cta" href="dashboard-editorial.html">Ver o dashboard editorial →</a>
+</header>
+<main>
+  <h2>O que fazemos</h2>
+  <div class="grid">
+    <article class="card">
+      <span class="ico" aria-hidden="true">🚨</span>
+      <h3>Alertas que viram ação</h3>
+      <p>Quando o Fluxo Editorial sinaliza um manuscrito parado — sem revisor, revisão em atraso — localizamos o editor de seção responsável e o notificamos pelo próprio sistema, preservando o histórico de notificações.</p>
+    </article>
+    <article class="card">
+      <span class="ico" aria-hidden="true">📬</span>
+      <h3>Caixa de entrada sob controle</h3>
+      <p>Resumos a cada 3 horas, limpeza de promoções e newsletters com checklist aprovado pelo editor, e pendências editoriais sempre à vista.</p>
+    </article>
+    <article class="card">
+      <span class="ico" aria-hidden="true">🗂️</span>
+      <h3>Tudo registrado</h3>
+      <p>Cada ação entra em uma planilha de histórico com data, manuscrito e responsável. O dashboard público mostra apenas números agregados e anonimizados.</p>
+    </article>
+    <article class="card">
+      <span class="ico" aria-hidden="true">🎓</span>
+      <h3>Carreira e pesquisa</h3>
+      <p>Acompanhamento da preparação para a promoção a professor titular, organização de comprovantes e apoio à pesquisa em modelagem de dispersão atmosférica.</p>
+    </article>
+  </div>
+
+  <h2>Como funciona o fluxo</h2>
+  <div class="flow">
+    <div class="step"><p><strong>Alerta chega.</strong> O sistema avisa que um manuscrito está parado, com o ID embutido no link.</p></div>
+    <div class="step"><p><strong>Editor localizado.</strong> Buscamos o manuscrito na tabela do fluxo e identificamos o editor de seção.</p></div>
+    <div class="step"><p><strong>Notificação registrada.</strong> O aviso sai pelo modal do próprio dashboard — assim fica contado quantas vezes cada editor foi acionado.</p></div>
+    <div class="step"><p><strong>Confirmação e arquivo.</strong> O editor-chefe recebe um e-mail com os detalhes, o alerta é rotulado e arquivado, e a ação entra no histórico.</p></div>
+  </div>
+
+  <h2>Privacidade</h2>
+  <p class="note"><strong>LGPD em primeiro lugar.</strong> Este portal e o dashboard exibem somente dados agregados: sem nomes completos, sem e-mails, sem títulos de manuscritos. Os detalhes individuais ficam restritos aos sistemas internos da revista.</p>
+</main>
+<footer>
+  Ipê · assistente digital editorial e acadêmico<br>
+  <a href="dashboard-editorial.html">Dashboard editorial</a> · Atualizado em 17/12/2026
+</footer>
+</body>
+</html>
